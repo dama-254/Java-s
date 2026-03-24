@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div id="calculator">
+    <h2>JS Calculator</h2>
+    
+    <input type="number" id="num1" placeholder="First Number">
+    <input type="number" id="num2" placeholder="Second Number">
+    
+    <div class="operators">
+        <button onclick="handleCalc('+')">+</button>
+        <button onclick="handleCalc('-')">-</button>
+        <button onclick="handleCalc('*')">*</button>
+        <button onclick="handleCalc('/')">/</button>
+    </div>
+
+    <h3 id="result-display">Result: 0</h3>
+    
+    <hr>
+    <h4>History</h4>
+    <ul id="history-list"></ul>
+<script src="Script.js"></script>
+</div>  
+</body>
+</html>
